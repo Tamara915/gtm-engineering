@@ -40,7 +40,6 @@ See [the-lab.md](the-lab.md).
 case-studies/   one folder per shipped build
 the-lab.md      what I'm working on now
 templates/      the template I use to write up a new build
-notes/          interview prep and working notes
 ```
 
 Company names, colleague names and internal pipeline figures are kept out on purpose.

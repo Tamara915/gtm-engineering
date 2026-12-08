@@ -3,3 +3,4 @@
 *.env
 *.csv
 node_modules/
+notes/
