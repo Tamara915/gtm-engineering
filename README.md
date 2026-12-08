@@ -22,6 +22,14 @@ Came into GTM engineering from growth marketing, so I build with the campaign in
 
 Each folder has the problem, what I built, the result, a workflow diagram, and (where I can share it) sanitized exports and prompts.
 
+## Lab
+
+Small working prototypes I build to test an idea. Code you can run.
+
+| # | Project | What it does |
+|---|---|---|
+| 01 | [Transcript to signal](lab/01-transcript-to-signal/) | An LLM pulls facts out of sales call snippets and plain rules pick the next best action for each contact. Python. |
+
 ## Currently building
 
 See [the-lab.md](the-lab.md).
@@ -38,6 +46,7 @@ See [the-lab.md](the-lab.md).
 
 ```
 case-studies/   one folder per shipped build
+lab/            small runnable prototypes
 the-lab.md      what I'm working on now
 templates/      the template I use to write up a new build
 ```
